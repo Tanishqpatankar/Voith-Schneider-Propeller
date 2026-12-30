@@ -1,0 +1,19 @@
+# Default text normalization
+* text=auto eol=lf
+
+# SolidWorks binary files (never alter bytes/line endings)
+*.SLDPRT binary
+*.SLDASM binary
+*.SLDDRW binary
+*.sldprt binary
+*.sldasm binary
+*.slddrw binary
+
+# Media, documents, and archives
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.mp4 binary
+*.pdf binary
+*.zip binary

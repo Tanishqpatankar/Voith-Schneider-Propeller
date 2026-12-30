@@ -1,0 +1,27 @@
+# SolidWorks temporary, lock, and backup files
+~$*
+*.swb
+*.swp
+*.bak
+*.old
+*.err
+*.log
+*.tmp
+~*
+
+# SolidWorks simulation & cache directories
+*.MFC
+*.CWR
+*.CWI
+
+# Windows / macOS OS metadata
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+._*
+
+# Editor / IDE files
+.vscode/
+.idea/
