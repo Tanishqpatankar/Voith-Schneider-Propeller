@@ -1,7 +1,6 @@
 # Voith-Schneider Propeller (VSP) — SolidWorks CAD Project
 
 ![SolidWorks](https://img.shields.io/badge/CAD-SolidWorks-red?style=flat-square)
-![Course](https://img.shields.io/badge/Course-ME202%20CAD%20Project-blue?style=flat-square)
 ![Institution](https://img.shields.io/badge/IIT%20Ropar-2025MEB1605-informational?style=flat-square)
 ![Files](https://img.shields.io/badge/Download-Complete%20CAD%20ZIP%20(15.38%20MB)-brightgreen?style=flat-square)
 
@@ -28,9 +27,6 @@ A complete **3D CAD model, mechanical assembly, engineering drawings, animations
 
 - **Project:** Voith-Schneider Propeller (VSP) — Cycloidal Marine Propulsion System
 - **Author:** Tanishq Patankar
-- **Entry No.:** `2025MEB1605`
-- **Group / Section:** Group 12, Section C
-- **Course:** ME202 CAD Project, IIT Ropar
 - **Units:** Millimeters (`mm`)
 
 ### Objective
@@ -78,7 +74,7 @@ Design and model a working **cycloidal propeller** inspired by the Voith-Schneid
 ### Option 2: Clone with Git
 
 ```bash
-git clone https://github.com/<your-username>/Voith-Schneider-Propeller.git
+git clone https://github.com/Tanishqpatankar/Voith-Schneider-Propeller.git
 cd Voith-Schneider-Propeller/cad
 ```
 
@@ -191,10 +187,3 @@ Voith-Schneider-Propeller/
 
 ---
 
-## References
-
-1. Voith Turbo, *"The Voith Schneider Propeller: Construction and Kinematics,"* Marine Propulsion Technical Documentation, Voith Group.
-
----
-
-*Designed with SOLIDWORKS Educational Product for instructional use (ME202 CAD Project, IIT Ropar).*
